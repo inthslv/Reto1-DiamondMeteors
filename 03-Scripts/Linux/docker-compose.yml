@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password_seguro
+      MYSQL_DATABASE: reservas_db
+      MYSQL_USER: reservas_user
+      MYSQL_PASSWORD: user_password_seguro
+    volumes:
+      - db_data:/var/lib/mysql
+
+  web:
+    image: wordpress:latest
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: reservas_user
+      WORDPRESS_DB_PASSWORD: user_password_seguro
+      WORDPRESS_DB_NAME: reservas_db
+    depends_on:
+      - db
+
+volumes:
+  db_data:
