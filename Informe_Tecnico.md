@@ -30,7 +30,7 @@ El objetivo de este proyecto fue simular un entorno corporativo híbrido (Window
 
 *(El equipo aplicó el modelo de Tiering: Tier 0 para DC01, Tier 1 para SRV-LNX01 y Tier 2 para WKS01).*
 
-![Topología de red del laboratorio segmentada por VMnet](../Diagramas/diagrama-red.png)
+![Topología de red del laboratorio segmentada por VMnet](../Diagramas/Diagrama_Reto1.png)
 
 ---
 
